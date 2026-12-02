@@ -1,0 +1,10 @@
+*.h5
+dataset/
+logs/
+Original/
+Choroid/
+Vascular/
+__pycache__/
+*.png
+*.jpg
+*.tif
